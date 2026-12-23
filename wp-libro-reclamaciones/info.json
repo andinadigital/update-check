@@ -2,17 +2,18 @@
   "name": "Libro de Reclamaciones - INDECOPI Perú",
   "slug": "wp-libro-reclamaciones",
   "author": "<a href='https://andina.digital'>Andina Digital</a>",
-  "author_profile": "http://profiles.wordpress.org/edgardot",
-  "version": "1.4.2",
+  "author_profile": "https://andina.digital/catalogo/",
+  "homepage": "https://andina.digital/producto/libro-de-reclamaciones-indecopi-peru/",
+  "version": "1.5.0",
   "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=wp-libro-reclamaciones",
-  "requires": "3.0",
-  "tested": "6.0",
+  "requires": "6.0",
+  "tested": "7.2",
   "requires_php": "8.0",
-  "last_updated": "2024-12-27 22:07:53",
+  "last_updated": "2026-12-22 12:00:00",
   "sections": {
     "description": "Habilita el Libro de Reclamaciones en tu sitio web, exigido por Indecopi Perú.",
     "installation": "Click the activate button and that's it.",
-    "changelog": "<h4>1.0 –  1 august 2021</h4><ul><li>Bug fixes.</li><li>Initital release.</li></ul>"
+    "changelog": "<h4>1.5.0 – 22 diciembre 2026</h4><ul><li>Seguridad: los datos de los reclamantes ya no se escriben en el registro de errores del servidor.</li><li>Protección contra envíos automáticos en el formulario público.</li><li>Corregido un error que podía bloquear el escritorio al comprobar actualizaciones.</li><li>Sin licencia activa, el formulario público y la consulta de reclamos siguen funcionando; responder, exportar y los ajustes requieren licencia.</li><li>Nuevo sistema de licencia y actualizaciones: la clave guardada se conserva, el plugin admite las actualizaciones automáticas de WordPress y la pantalla de licencia pasa a ser la misma en todos los plugins de Andina Digital.</li></ul><h4>1.0 –  1 august 2021</h4><ul><li>Bug fixes.</li><li>Initital release.</li></ul>"
   },
   "banners": {
     "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",

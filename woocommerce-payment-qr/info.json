@@ -2,17 +2,18 @@
   "name": "Woocommerce Payment QR",
   "slug": "woocommerce-payment-qr",
   "author": "<a href='https://andina.digital'>Andina Software SAC - Edgardo Tupiño</a>",
-  "author_profile": "https://andina.digital/plugins",
-  "version": "2.1.9",
-  "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=wocommerce-paymetn-qr",
-  "requires": "3.0",
-  "tested": "6.0",
-  "requires_php": "8.0",
-  "last_updated": "2024-12-27 18:32:42",
+  "author_profile": "https://andina.digital/catalogo/",
+  "homepage": "https://andina.digital/producto/pagos-qr-yape-plin-y-otros-woocommerce/",
+  "version": "2.2.0",
+  "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-payment-qr",
+  "requires": "6.5",
+  "tested": "7.2",
+  "requires_php": "8.1",
+  "last_updated": "2026-12-22 12:00:00",
   "sections": {
     "description": "Pasarela de pago de WooCommerce para procesar pagos con códigos QR.",
     "installation": "Haz clic en el botón de activar y listo.",
-    "changelog": "<h4>1.2.1 – 21 julio 2024</h4><ul><li>Corrección de errores menores.</li><li>Compatibilidad mejorada con WooCommerce 6.0.</li></ul>"
+    "changelog": "<h4>2.2.0 – 22 diciembre 2026</h4><ul><li>Seguridad: un comprobante subido deja el pedido «En espera» hasta que lo apruebes; ya no lo marca como pagado.</li><li>Seguridad: solo el dueño del pedido ve los datos de pago y puede subir el comprobante.</li><li>Los comprobantes se guardan fuera de la biblioteca de medios y se ven solo con permisos.</li><li>Nuevo sistema de licencia y actualizaciones: la clave guardada se conserva, el plugin admite las actualizaciones automáticas de WordPress y la pantalla de licencia pasa a ser la misma en todos los plugins de Andina Digital.</li></ul><h4>1.2.1 – 21 julio 2024</h4><ul><li>Corrección de errores menores.</li><li>Compatibilidad mejorada con WooCommerce 6.0.</li></ul>"
   },
   "banners": {
     "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",

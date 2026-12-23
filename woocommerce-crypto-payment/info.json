@@ -1,21 +1,22 @@
 {
-	"name": "Woocommerce Crypto Payment",
-	"slug": "woocommerce-crypto-payment",
-	"author": "<a href='https://andina.digital'>Andina Software SAC - Edgardo Tupiño</a>",
-	"author_profile": "https://andina.digital/plugins",
-	"version": "1.3.0",
-	"download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=wocommerce-crypto-payment",
-	"requires": "3.0",
-	"tested": "6.0",
-	"requires_php": "8.0",
-	"last_updated": "2024-12-22 02:00:00",
-	"sections": {
-		"description": "Pasarela de pago de WooCommerce para procesar pagos con Metamask y criptomonedas como ETH, BTC y USDC.",
-		"installation": "Haz clic en el botón de activar y listo.",
-		"changelog": "<h4>1.2.1 – 21 julio 2024</h4><ul><li>Corrección de errores menores.</li><li>Compatibilidad mejorada con WooCommerce 6.0.</li></ul>"
-	},
-	"banners": {
-		"low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
-		"high": "https://andina.digital/wp-content/uploads/updater/banner-1544x500.jpg"
-	}
+  "name": "Woocommerce Crypto Payment",
+  "slug": "woocommerce-crypto-payment",
+  "author": "<a href='https://andina.digital'>Andina Software SAC - Edgardo Tupiño</a>",
+  "author_profile": "https://andina.digital/catalogo/",
+  "homepage": "https://andina.digital/producto/web3-crypto-woocommerce-payment/",
+  "version": "1.4.0",
+  "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-crypto-payment",
+  "requires": "6.0",
+  "tested": "7.2",
+  "requires_php": "8.0",
+  "last_updated": "2026-12-22 12:00:00",
+  "sections": {
+    "description": "Pasarela de pago de WooCommerce para procesar pagos con Metamask y criptomonedas como ETH, BTC y USDC.",
+    "installation": "Haz clic en el botón de activar y listo.",
+    "changelog": "<h4>1.4.0 – 22 diciembre 2026</h4><ul><li>Seguridad: el pago se verifica en la cadena de bloques (red, destinatario, importe y confirmaciones) antes de marcar el pedido; hasta entonces queda «En espera».</li><li>El importe en criptomoneda se calcula en el servidor.</li><li>Nuevos ajustes: confirmaciones necesarias y nodo RPC por red.</li><li>Se retira la clave de Etherscan incluida en versiones anteriores.</li><li>Nuevo sistema de licencia y actualizaciones: la clave guardada se conserva, el plugin admite las actualizaciones automáticas de WordPress y la pantalla de licencia pasa a ser la misma en todos los plugins de Andina Digital.</li></ul><h4>1.2.1 – 21 julio 2024</h4><ul><li>Corrección de errores menores.</li><li>Compatibilidad mejorada con WooCommerce 6.0.</li></ul>"
+  },
+  "banners": {
+    "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
+    "high": "https://andina.digital/wp-content/uploads/updater/banner-1544x500.jpg"
+  }
 }

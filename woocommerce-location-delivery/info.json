@@ -2,17 +2,18 @@
   "name": "WooCommerce Location Delivery",
   "slug": "woocommerce-location-delivery",
   "author": "<a href='https://andina.digital'>Andina Digital</a>",
-  "author_profile": "http://profiles.wordpress.org/edgardot",
-  "version": "1.3.3",
+  "author_profile": "https://andina.digital/catalogo/",
+  "homepage": "https://andina.digital/producto/woocommerce-location-delivery/",
+  "version": "1.4.0",
   "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-location-delivery",
-  "requires": "3.0",
-  "tested": "6.0",
+  "requires": "6.0",
+  "tested": "7.2",
   "requires_php": "8.0",
-  "last_updated": "2024-12-29 15:09:46",
+  "last_updated": "2026-12-22 12:00:00",
   "sections": {
     "description": "Reconoce la ubicación geográfica mediante Google Maps, para usarla en el Checkout de Woocommerce y la coloca en el campo de dirección (Billing Address).",
     "installation": "Click the activate button and that's it.",
-    "changelog": "<h4>1.0 –  1 august 2021</h4><ul><li>Bug fixes.</li><li>Initital release.</li></ul>"
+    "changelog": "<h4>1.4.0 – 22 diciembre 2026</h4><ul><li>Seguridad: se validan las coordenadas del mapa que llegan desde el checkout.</li><li>Google Maps: el plugin ya no incluye una clave propia. <strong>Acción necesaria:</strong> configura tu clave de Google Maps en WooCommerce → Location Delivery.</li><li>El recargo por delivery se calcula en el servidor.</li><li>Nuevo sistema de licencia y actualizaciones: la clave guardada se conserva, el plugin admite las actualizaciones automáticas de WordPress y la pantalla de licencia pasa a ser la misma en todos los plugins de Andina Digital.</li></ul><h4>1.0 –  1 august 2021</h4><ul><li>Bug fixes.</li><li>Initital release.</li></ul>"
   },
   "banners": {
     "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
