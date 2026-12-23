@@ -4,16 +4,16 @@
   "author": "<a href='https://andina.digital'>Andina Digital</a>",
   "author_profile": "https://andina.digital/catalogo/",
   "homepage": "https://andina.digital/producto/woocommerce-andina-culqi-payments/",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-andina-culqi-payments",
   "requires": "6.2",
   "tested": "7.2",
   "requires_php": "8.0",
-  "last_updated": "2026-12-22 12:00:00",
+  "last_updated": "2026-12-22 21:30:00",
   "sections": {
     "description": "Pasarela de pagos Culqi para WooCommerce: checkout transparente, 3DS, tarjetas guardadas, cuotas, Yape, reembolsos y suscripciones recurrentes.",
     "installation": "Sube el ZIP en Plugins > Añadir nuevo, activa el plugin e ingresa tu licencia en Culqi Payments > Licencia.",
-    "changelog": "<h4>1.3.0 – 22 diciembre 2026</h4><ul><li>Seguridad: las acciones sobre un pedido exigen la clave de ese pedido y el pago se confirma contra la API de Culqi (estado, importe y moneda).</li><li>Seguridad: en suscripciones, el primer cobro del plan debe coincidir con el total del pedido.</li><li>Webhooks: se autentican con usuario y contraseña. <strong>Acción necesaria:</strong> activa la autenticación del webhook en CulqiPanel y escribe los mismos datos en Culqi Payments → Configuración.</li><li>Las llaves secretas ya no se muestran en la pantalla de configuración.</li><li>Nuevo sistema de licencia y actualizaciones: la clave guardada se conserva, el plugin admite las actualizaciones automáticas de WordPress y la pantalla de licencia pasa a ser la misma en todos los plugins de Andina Digital.</li></ul><h4>1.2.1</h4><ul><li>Corrige un error crítico en el checkout con WooCommerce Blocks sin licencia activa.</li><li>Redirección automática a la página de licencia tras la primera activación.</li><li>Heartbeat diario de estado del sitio hacia Andina Digital.</li></ul>"
+    "changelog": "<h4>1.3.1 – 22 diciembre 2026</h4><ul><li>Las licencias vencidas dejan de habilitar el plugin: renueva tu licencia en andina.digital para seguir usándolo.</li><li>Al validar la licencia, el plugin informa a andina.digital de su versión y de un contador de uso de los últimos 30 días. No se envían datos personales ni de pedidos.</li></ul><h4>1.3.0 – 22 diciembre 2026</h4><ul><li>Seguridad: las acciones sobre un pedido exigen la clave de ese pedido y el pago se confirma contra la API de Culqi (estado, importe y moneda).</li><li>Seguridad: en suscripciones, el primer cobro del plan debe coincidir con el total del pedido.</li><li>Webhooks: se autentican con usuario y contraseña. <strong>Acción necesaria:</strong> activa la autenticación del webhook en CulqiPanel y escribe los mismos datos en Culqi Payments → Configuración.</li><li>Las llaves secretas ya no se muestran en la pantalla de configuración.</li><li>Nuevo sistema de licencia y actualizaciones: la clave guardada se conserva, el plugin admite las actualizaciones automáticas de WordPress y la pantalla de licencia pasa a ser la misma en todos los plugins de Andina Digital.</li></ul><h4>1.2.1</h4><ul><li>Corrige un error crítico en el checkout con WooCommerce Blocks sin licencia activa.</li><li>Redirección automática a la página de licencia tras la primera activación.</li><li>Heartbeat diario de estado del sitio hacia Andina Digital.</li></ul>"
   },
   "banners": {
     "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",

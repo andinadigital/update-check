@@ -4,16 +4,16 @@
   "author": "<a href='https://andina.digital'>Andina Digital</a>",
   "author_profile": "https://andina.digital/catalogo/",
   "homepage": "https://andina.digital/producto/facturacion-electronica-sunat-woocommerce/",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-andina-facturacion-electronica",
   "requires": "6.0",
   "tested": "7.2",
   "requires_php": "8.0",
-  "last_updated": "2026-12-22 12:00:00",
+  "last_updated": "2026-12-22 21:30:00",
   "sections": {
     "description": "Facturación electrónica SUNAT para WooCommerce: emite facturas, boletas y notas desde los pedidos, con XML firmado, CDR de SUNAT y PDF con código QR.",
     "installation": "Sube el ZIP en Plugins > Añadir nuevo, activa el plugin e ingresa tu licencia en Facturación SUNAT > Licencia.",
-    "changelog": "<h4>1.2.0 – 22 diciembre 2026</h4><ul><li>Nuevo sistema de licencia y actualizaciones: la clave guardada se conserva, el plugin admite las actualizaciones automáticas de WordPress y la pantalla de licencia pasa a ser la misma en todos los plugins de Andina Digital.</li><li>Sin licencia activa no se emiten comprobantes; los ya emitidos se pueden consultar y descargar (PDF, XML y CDR) desde «Comprobantes emitidos».</li><li>Se retira el envío diario de datos de uso.</li></ul><h4>1.1.2</h4><ul><li>La activación y la validación de la licencia identifican el producto, para que solo una licencia de este plugin lo habilite.</li></ul><h4>1.1.1</h4><ul><li>El importe del comprobante coincide con el total cobrado en el pedido cuando hay descuentos, cupones o cantidades que no dividen exacto.</li><li>Las notas de crédito parciales registran su propio importe en el panel y en el reporte de ventas.</li><li>Aviso en el pedido y en el registro cuando el total del comprobante difiere del total del pedido.</li></ul><h4>1.1.0</h4><ul><li>Pantalla de Soporte y diagnóstico, con envío del informe a Andina Digital.</li></ul>"
+    "changelog": "<h4>1.2.1 – 22 diciembre 2026</h4><ul><li>Las licencias vencidas dejan de habilitar el plugin: renueva tu licencia en andina.digital para seguir usándolo.</li><li>Al validar la licencia, el plugin informa a andina.digital de su versión y de un contador de uso de los últimos 30 días. No se envían datos personales ni de pedidos.</li></ul><h4>1.2.0 – 22 diciembre 2026</h4><ul><li>Nuevo sistema de licencia y actualizaciones: la clave guardada se conserva, el plugin admite las actualizaciones automáticas de WordPress y la pantalla de licencia pasa a ser la misma en todos los plugins de Andina Digital.</li><li>Sin licencia activa no se emiten comprobantes; los ya emitidos se pueden consultar y descargar (PDF, XML y CDR) desde «Comprobantes emitidos».</li><li>Se retira el envío diario de datos de uso.</li></ul><h4>1.1.2</h4><ul><li>La activación y la validación de la licencia identifican el producto, para que solo una licencia de este plugin lo habilite.</li></ul><h4>1.1.1</h4><ul><li>El importe del comprobante coincide con el total cobrado en el pedido cuando hay descuentos, cupones o cantidades que no dividen exacto.</li><li>Las notas de crédito parciales registran su propio importe en el panel y en el reporte de ventas.</li><li>Aviso en el pedido y en el registro cuando el total del comprobante difiere del total del pedido.</li></ul><h4>1.1.0</h4><ul><li>Pantalla de Soporte y diagnóstico, con envío del informe a Andina Digital.</li></ul>"
   },
   "banners": {
     "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
