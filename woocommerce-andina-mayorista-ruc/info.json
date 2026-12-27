@@ -1,0 +1,22 @@
+{
+  "name": "Mayorista con RUC",
+  "slug": "woocommerce-andina-mayorista-ruc",
+  "author": "<a href='https://andina.digital'>Andina Digital</a>",
+  "author_profile": "https://andina.digital/catalogo/",
+  "homepage": "https://andina.digital/producto/mayorista-con-ruc-woocommerce/",
+  "version": "1.1.0",
+  "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-andina-mayorista-ruc",
+  "requires": "6.5",
+  "tested": "7.2",
+  "requires_php": "7.4",
+  "last_updated": "2026-12-27 21:40:00",
+  "sections": {
+    "description": "Ventas a empresas en WooCommerce: registro con RUC, grupos y listas de precios, pedido mínimo, crédito con abonos, productos reservados y pedido rápido.",
+    "installation": "<p>Sube el archivo ZIP desde Plugins, Añadir plugin, Subir plugin, actívalo e introduce tu clave en la pantalla de licencia de Mayorista con RUC.</p><p>También puedes instalarlo por FTP: <a href='https://andina.digital/docs/instalar-plugin-wordpress/'>guía de instalación</a>.</p>",
+    "changelog": "<h4>1.1.0 (2026-12-27)</h4><ul><li>Primera versión publicada.</li><li>Registro de empresas con validación del RUC, grupos y listas de precios.</li><li>Venta a crédito con abonos, saldos y vencimientos.</li><li>Productos y precios reservados, también con la licencia vencida.</li><li>Consulta de RUC opcional, en BETA.</li></ul>"
+  },
+  "banners": {
+    "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
+    "high": "https://andina.digital/wp-content/uploads/updater/banner-1544x500.jpg"
+  }
+}
