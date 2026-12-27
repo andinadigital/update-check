@@ -1,0 +1,22 @@
+{
+  "name": "Envíos Olva Courier",
+  "slug": "woocommerce-andina-olva",
+  "author": "<a href='https://andina.digital'>Andina Digital</a>",
+  "author_profile": "https://andina.digital/catalogo/",
+  "homepage": "https://andina.digital/producto/envios-olva-courier-woocommerce/",
+  "version": "1.0.1",
+  "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-andina-olva",
+  "requires": "6.5",
+  "tested": "7.2",
+  "requires_php": "7.4",
+  "last_updated": "2026-12-27 21:30:00",
+  "sections": {
+    "description": "Envíos por Olva Courier para WooCommerce: tarifas propias por destino y peso, registro de guías, etiquetas de despacho y correo con enlace de seguimiento. Conector de API configurable, en BETA.",
+    "installation": "<p>Sube el archivo ZIP desde Plugins, Añadir plugin, Subir plugin, actívalo e introduce tu clave en Envíos Olva Courier.</p><p>También puedes instalarlo por FTP: <a href='https://andina.digital/docs/instalar-plugin-wordpress/'>guía de instalación</a>.</p>",
+    "changelog": "<h4>1.0.1 (2026-12-27)</h4><ul><li>Primera versión publicada.</li><li>Tarifas por departamento, provincia, distrito y peso, con importación en CSV.</li><li>Registro de guías, etiqueta de despacho y aviso al cliente con su enlace de seguimiento.</li><li>Conector de API configurable, en BETA.</li></ul>"
+  },
+  "banners": {
+    "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
+    "high": "https://andina.digital/wp-content/uploads/updater/banner-1544x500.jpg"
+  }
+}
