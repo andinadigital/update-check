@@ -4,16 +4,16 @@
   "author": "<a href='https://andina.digital'>Andina Digital</a>",
   "author_profile": "https://andina.digital/catalogo/",
   "homepage": "https://andina.digital/producto/whatsapp-para-pedidos-woocommerce/",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-andina-whatsapp",
   "requires": "6.5",
   "tested": "7.2",
   "requires_php": "7.4",
-  "last_updated": "2026-12-28 18:55:00",
+  "last_updated": "2026-12-28 19:20:00",
   "sections": {
     "description": "Avisos del pedido, comprobante en PDF y recordatorio de carrito por WhatsApp con la API oficial de WhatsApp Business, con guía de conexión con Meta, permiso de cada cliente y registro de envíos y errores. Versión BETA.",
     "installation": "<p>Sube el archivo ZIP desde Plugins, Añadir plugin, Subir plugin, actívalo e introduce tu clave en WhatsApp, Licencia.</p><p>También puedes instalarlo por FTP: <a href='https://andina.digital/docs/instalar-plugin-wordpress/'>guía de instalación</a>.</p>",
-    "changelog": "<h4>1.1.0 (2026-12-28)</h4><ul><li>Interruptor general para encender o apagar el plugin sin perder los ajustes.</li><li>Guía de conexión con Meta en ocho pasos, con los campos para pegar tus claves.</li><li>Registro del número con PIN y suscripción de la cuenta desde el plugin.</li><li>Envío a Meta de las plantillas que faltan con un botón.</li><li>Registro de envíos con línea de tiempo y registro de errores uno por uno.</li><li>Duración de cada registro: siempre, 120, 60 o 30 días.</li><li>Pestaña de ayuda con preguntas frecuentes.</li></ul><h4>1.0.0 (2026-12-28)</h4><ul><li>Primera versión publicada, en BETA.</li><li>Avisos de pedido recibido, pagado, enviado con guía, completado y cancelado.</li><li>Boleta o factura en PDF con Facturación Electrónica SUNAT.</li><li>Recordatorio de carrito para quien aceptó ofertas.</li><li>Editor de mensajes con tres estilos, vista previa y botón con enlace.</li><li>Modo simulación, tope diario y costo estimado.</li></ul>"
+    "changelog": "<h4>1.1.1 (2026-12-28)</h4><ul><li>La actualización por FTP desde la 1.0 conserva el plugin encendido.</li><li>El informe de soporte se genera también sin licencia activa.</li><li>Dos notificaciones de Meta a la vez no hacen retroceder el estado de un mensaje.</li><li>Los días mínimos entre recordatorios de carrito se respetan aunque el registro dure menos.</li><li>La búsqueda de errores y el CSV respetan los filtros.</li></ul><h4>1.1.0 (2026-12-28)</h4><ul><li>Interruptor general para encender o apagar el plugin sin perder los ajustes.</li><li>Guía de conexión con Meta en ocho pasos, con los campos para pegar tus claves.</li><li>Registro del número con PIN y suscripción de la cuenta desde el plugin.</li><li>Envío a Meta de las plantillas que faltan con un botón.</li><li>Registro de envíos con línea de tiempo y registro de errores uno por uno.</li><li>Duración de cada registro: siempre, 120, 60 o 30 días.</li><li>Pestaña de ayuda con preguntas frecuentes.</li></ul><h4>1.0.0 (2026-12-28)</h4><ul><li>Primera versión publicada, en BETA.</li><li>Avisos de pedido recibido, pagado, enviado con guía, completado y cancelado.</li><li>Boleta o factura en PDF con Facturación Electrónica SUNAT.</li><li>Recordatorio de carrito para quien aceptó ofertas.</li><li>Editor de mensajes con tres estilos, vista previa y botón con enlace.</li><li>Modo simulación, tope diario y costo estimado.</li></ul>"
   },
   "banners": {
     "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
