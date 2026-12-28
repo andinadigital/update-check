@@ -1,0 +1,22 @@
+{
+  "name": "WhatsApp para pedidos",
+  "slug": "woocommerce-andina-whatsapp",
+  "author": "<a href='https://andina.digital'>Andina Digital</a>",
+  "author_profile": "https://andina.digital/catalogo/",
+  "homepage": "https://andina.digital/producto/whatsapp-para-pedidos-woocommerce/",
+  "version": "1.0.0",
+  "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-andina-whatsapp",
+  "requires": "6.5",
+  "tested": "7.2",
+  "requires_php": "7.4",
+  "last_updated": "2026-12-28 16:30:00",
+  "sections": {
+    "description": "Avisos del pedido, comprobante en PDF y recordatorio de carrito por WhatsApp con la API oficial de WhatsApp Business, con el permiso de cada cliente y un editor para personalizar los mensajes. Versión BETA.",
+    "installation": "<p>Sube el archivo ZIP desde Plugins, Añadir plugin, Subir plugin, actívalo e introduce tu clave en WhatsApp, Licencia.</p><p>También puedes instalarlo por FTP: <a href='https://andina.digital/docs/instalar-plugin-wordpress/'>guía de instalación</a>.</p>",
+    "changelog": "<h4>1.0.0 (2026-12-28)</h4><ul><li>Primera versión publicada, en BETA.</li><li>Avisos de pedido recibido, pagado, enviado con guía, completado y cancelado.</li><li>Boleta o factura en PDF con Facturación Electrónica SUNAT.</li><li>Recordatorio de carrito para quien aceptó ofertas.</li><li>Editor de mensajes con tres estilos, vista previa y botón con enlace.</li><li>Modo simulación, tope diario y costo estimado.</li></ul>"
+  },
+  "banners": {
+    "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
+    "high": "https://andina.digital/wp-content/uploads/updater/banner-1544x500.jpg"
+  }
+}
