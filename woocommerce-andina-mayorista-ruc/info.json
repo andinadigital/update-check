@@ -4,16 +4,16 @@
   "author": "<a href='https://andina.digital'>Andina Digital</a>",
   "author_profile": "https://andina.digital/catalogo/",
   "homepage": "https://andina.digital/producto/mayorista-con-ruc-woocommerce/",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "download_url": "https://andina.digital/secure-download.php?license_key={LICENSE_KEY}&plugin_name=woocommerce-andina-mayorista-ruc",
   "requires": "6.5",
   "tested": "7.2",
   "requires_php": "7.4",
-  "last_updated": "2026-12-28 17:00:00",
+  "last_updated": "2027-01-02 15:45:00",
   "sections": {
     "description": "Ventas a empresas en WooCommerce: registro con RUC, grupos y listas de precios, pedido mínimo, crédito con abonos, productos reservados y pedido rápido.",
     "installation": "<p>Sube el archivo ZIP desde Plugins, Añadir plugin, Subir plugin, actívalo e introduce tu clave en la pantalla de licencia de Mayorista con RUC.</p><p>También puedes instalarlo por FTP: <a href='https://andina.digital/docs/instalar-plugin-wordpress/'>guía de instalación</a>.</p>",
-    "changelog": "<h4>1.2.0 (2026-12-28)</h4><ul><li>Pantalla de inicio con los primeros pasos, el estado de cada función y preguntas frecuentes.</li><li>Ajustes en secciones y pantallas con textos más claros.</li><li>Consulta de RUC con tu clave de API Perú, Decolecta o Migo, con botón para probarla.</li><li>Formulario de registro nuevo, en escritorio y en celular.</li><li>Aviso si la empresa está de baja o no habida antes de aprobarla.</li><li>Si la consulta no responde, el cliente escribe sus datos y la solicitud llega igual.</li><li>Una clave por servicio y límites que protegen el saldo de tu consulta.</li><li>Pedido rápido y tabla de precios con diseño nuevo.</li><li>Listas de clientes, grupos, precios y créditos corregidas en celular.</li></ul><h4>1.1.0 (2026-12-27)</h4><ul><li>Primera versión publicada.</li><li>Registro de empresas con validación del RUC, grupos y listas de precios.</li><li>Venta a crédito con abonos, saldos y vencimientos.</li><li>Productos y precios reservados, también con la licencia vencida.</li><li>Consulta de RUC opcional, en BETA.</li></ul>"
+    "changelog": "<h4>1.2.1 (2027-01-02)</h4><ul><li>Sitio de pruebas (staging): la licencia admite ahora un dominio de pruebas, que se registra en andina.digital, en Mi cuenta → Claves de licencia. En ese sitio el plugin funciona sin ocupar el sitio de la licencia y muestra el aviso «Plugin Mayorista con RUC activo en staging». En el sitio en producción no cambia nada.</li></ul><h4>1.2.0 (2026-12-28)</h4><ul><li>Pantalla de inicio con los primeros pasos, el estado de cada función y preguntas frecuentes.</li><li>Ajustes en secciones y pantallas con textos más claros.</li><li>Consulta de RUC con tu clave de API Perú, Decolecta o Migo, con botón para probarla.</li><li>Formulario de registro nuevo, en escritorio y en celular.</li><li>Aviso si la empresa está de baja o no habida antes de aprobarla.</li><li>Si la consulta no responde, el cliente escribe sus datos y la solicitud llega igual.</li><li>Una clave por servicio y límites que protegen el saldo de tu consulta.</li><li>Pedido rápido y tabla de precios con diseño nuevo.</li><li>Listas de clientes, grupos, precios y créditos corregidas en celular.</li></ul><h4>1.1.0 (2026-12-27)</h4><ul><li>Primera versión publicada.</li><li>Registro de empresas con validación del RUC, grupos y listas de precios.</li><li>Venta a crédito con abonos, saldos y vencimientos.</li><li>Productos y precios reservados, también con la licencia vencida.</li><li>Consulta de RUC opcional, en BETA.</li></ul>"
   },
   "banners": {
     "low": "https://andina.digital/wp-content/uploads/updater/banner-772x250.jpg",
